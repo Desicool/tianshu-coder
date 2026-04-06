@@ -1,0 +1,17 @@
+[package]
+name = "coder_rust"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tianshu = "0.1"
+tianshu-llm-openai = "0.1"
+tianshu-observe = "0.1"
+async-trait = "0.1"
+tokio = { version = "1", features = ["full"] }
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+chrono = { version = "0.4", features = ["serde"] }
